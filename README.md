@@ -25,7 +25,7 @@
 
 ### Game development libraries
 
-* [crsfml](https://github.com/oprypin/crsfml) ☆357
+* [crsfml](https://github.com/oprypin/crsfml) ☆356
 * [crystal-chipmunk](https://github.com/oprypin/crystal-chipmunk) ☆45
 * [crystal-imgui](https://github.com/oprypin/crystal-imgui) ☆75
 * [crystal-imgui-sfml](https://github.com/oprypin/crystal-imgui-sfml) ☆18
