@@ -5,19 +5,19 @@
 ### Plugins
 
 * [hatch-mkdocs](https://github.com/mkdocs/hatch-mkdocs) ☆17
-* [markdown-callouts](https://github.com/oprypin/markdown-callouts) ☆45
+* [markdown-callouts](https://github.com/oprypin/markdown-callouts) ☆46
 * [mkdocs-section-index](https://github.com/oprypin/mkdocs-section-index) ☆97
-* [mkdocs-literate-nav](https://github.com/oprypin/mkdocs-literate-nav) ☆104
-* [mkdocs-gen-files](https://github.com/oprypin/mkdocs-gen-files) ☆143
-* [mkdocs-same-dir](https://github.com/oprypin/mkdocs-same-dir) ☆46
-* [mkdocs-code-validator](https://github.com/oprypin/mkdocs-code-validator) ☆4
-* **\***[mkdocs-redirects](https://github.com/mkdocs/mkdocs-redirects) ☆246
-* **\***[mkdocs-autorefs](https://github.com/mkdocstrings/autorefs) ☆84
+* [mkdocs-literate-nav](https://github.com/oprypin/mkdocs-literate-nav) ☆105
+* [mkdocs-gen-files](https://github.com/oprypin/mkdocs-gen-files) ☆144
+* [mkdocs-same-dir](https://github.com/oprypin/mkdocs-same-dir) ☆47
+* [mkdocs-code-validator](https://github.com/oprypin/mkdocs-code-validator) ☆5
+* **\***[mkdocs-redirects](https://github.com/mkdocs/mkdocs-redirects) ☆247
+* **\***[mkdocs-autorefs](https://github.com/mkdocstrings/autorefs) ☆85
 
 ### API documentation
 
 * **\***[mkdocstrings/mkdocstrings](https://github.com/mkdocstrings/mkdocstrings) ☆2.1k
-* [mkdocstrings/crystal](https://github.com/mkdocstrings/crystal) ☆31
+* [mkdocstrings/crystal](https://github.com/mkdocstrings/crystal) ☆32
 
 </td><td>
 
@@ -25,7 +25,7 @@
 
 ### Game development libraries
 
-* [crsfml](https://github.com/oprypin/crsfml) ☆356
+* [crsfml](https://github.com/oprypin/crsfml) ☆354
 * [crystal-chipmunk](https://github.com/oprypin/crystal-chipmunk) ☆45
 * [crystal-imgui](https://github.com/oprypin/crystal-imgui) ☆75
 * [crystal-imgui-sfml](https://github.com/oprypin/crystal-imgui-sfml) ☆18
@@ -41,14 +41,14 @@
 
 ## Gaming
 
-* [sixcells](https://github.com/oprypin/sixcells) ☆81
+* [sixcells](https://github.com/oprypin/sixcells) ☆80
 * [game-bots](https://github.com/oprypin/game-bots) ☆5
 
 ## GitHub
 
 * [nightly.link](https://github.com/oprypin/nightly.link) ☆1.0k
 * [find-latest-tag](https://github.com/oprypin/find-latest-tag) ☆37
-* [crystal-lang/install-crystal](https://github.com/crystal-lang/install-crystal) ☆77
+* [crystal-lang/install-crystal](https://github.com/crystal-lang/install-crystal) ☆76
 
 ## Python
 
